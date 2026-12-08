@@ -440,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1962-single-threaded-cpu](https://github.com/Trinav2001/leetcode/tree/master/1962-single-threaded-cpu) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Trinav2001/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Trinav2001/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3650-minimum-cost-path-with-edge-reversals](https://github.com/Trinav2001/leetcode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Merge Sort
 |  |
 | ------- |
@@ -957,6 +958,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Trinav2001/leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Trinav2001/leetcode/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/Trinav2001/leetcode/tree/master/0684-redundant-connection) |
+| [3650-minimum-cost-path-with-edge-reversals](https://github.com/Trinav2001/leetcode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -1075,4 +1077,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Trinav2001/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+## Shortest Path
+|  |
+| ------- |
+| [3650-minimum-cost-path-with-edge-reversals](https://github.com/Trinav2001/leetcode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 <!---LeetCode Topics End-->
