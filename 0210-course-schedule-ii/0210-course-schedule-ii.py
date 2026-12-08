@@ -1,29 +1,33 @@
 class Solution:
     def findOrder(self, numCourses: int, prerequisites: list[list[int]]) -> list[int]:
-        graph = defaultdict(list)
+        preMap = {i : [] for i in range(numCourses)}
+
         output = []
-        indegree = [0] * numCourses
-        q = deque()
+        visited = set()
+        visiting = set()
 
-        for course, prereq in prerequisites:
-            graph[prereq].append(course)
-            indegree[course] += 1
+        for crs, pre in prerequisites:
+            preMap[crs].append(pre)
         
-        for course in range(numCourses):
-            if indegree[course] == 0:
-                q.append(course)
-
-        while q:
-            course = q.popleft()
-
-            for nei in graph[course]:
-                indegree[nei] -= 1
-                if indegree[nei] == 0:
-                    q.append(nei)
+        def dfs(crs):
+            if crs in visiting:
+                return False
             
-            output.append(course)
-        
-        return output if len(output) == numCourses else []
-        
+            if crs in visited:
+                return True
+            
+            visiting.add(crs)
+            for nei in preMap[crs]:
+                if not dfs(nei):
+                    return False
+            
+            visiting.remove(crs)
+            visited.add(crs)
+            output.append(crs)
+            return True
 
+        for crs in range(numCourses):
+            if not dfs(crs):
+                return []
         
+        return output
