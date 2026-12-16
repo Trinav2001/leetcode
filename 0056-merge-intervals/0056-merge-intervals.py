@@ -1,7 +1,7 @@
 class Solution:
     def merge(self, intervals: list[list[int]]) -> list[list[int]]:
-        output = []
         intervals.sort()
+        output = []
         output.append(intervals[0])
 
         for interval in intervals:
@@ -14,7 +14,7 @@ class Solution:
                 output[-1][1] = max(end, lastIntervalEnd)
             
             else:
-                output.append([start, end])
+                output.append(interval)
         
         return output
         
