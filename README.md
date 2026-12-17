@@ -302,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1894-merge-strings-alternately](https://github.com/Trinav2001/leetcode/tree/master/1894-merge-strings-alternately) |
 | [2390-removing-stars-from-a-string](https://github.com/Trinav2001/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/Trinav2001/leetcode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Trinav2001/leetcode/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Trie
 |  |
 | ------- |
@@ -370,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/Trinav2001/leetcode/tree/master/1768-merge-strings-alternately) |
 | [1894-merge-strings-alternately](https://github.com/Trinav2001/leetcode/tree/master/1894-merge-strings-alternately) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/Trinav2001/leetcode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Trinav2001/leetcode/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -427,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0816-design-hashset](https://github.com/Trinav2001/leetcode/tree/master/0816-design-hashset) |
 | [0817-design-hashmap](https://github.com/Trinav2001/leetcode/tree/master/0817-design-hashmap) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/Trinav2001/leetcode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Trinav2001/leetcode/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -620,6 +623,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/Trinav2001/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Trinav2001/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/Trinav2001/leetcode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Trinav2001/leetcode/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Math
 |  |
 | ------- |
@@ -912,6 +916,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Trinav2001/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0572-subtree-of-another-tree](https://github.com/Trinav2001/leetcode/tree/master/0572-subtree-of-another-tree) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/Trinav2001/leetcode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Trinav2001/leetcode/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -1074,16 +1079,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Trinav2001/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/Trinav2001/leetcode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Trinav2001/leetcode/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Trinav2001/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/Trinav2001/leetcode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Trinav2001/leetcode/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Trinav2001/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/Trinav2001/leetcode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Trinav2001/leetcode/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -1116,4 +1124,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/Trinav2001/leetcode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Trinav2001/leetcode/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
 <!---LeetCode Topics End-->
