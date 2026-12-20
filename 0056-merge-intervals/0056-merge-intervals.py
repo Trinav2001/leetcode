@@ -1,6 +1,7 @@
 class Solution:
     def merge(self, intervals: list[list[int]]) -> list[list[int]]:
         intervals.sort()
+
         output = []
         output.append(intervals[0])
 
@@ -11,10 +12,11 @@ class Solution:
             lastIntervalEnd = output[-1][1]
 
             if start <= lastIntervalEnd:
-                output[-1][1] = max(end, lastIntervalEnd)
+                output[-1][1] = max(lastIntervalEnd, end)
             
             else:
                 output.append(interval)
         
         return output
+
         
