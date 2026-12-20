@@ -5,9 +5,8 @@ class Solution:
 
         for i in range(2, len(coordinates)):
             x, y = coordinates[i]
-            if (x2 - x1) * (y - y1) != (y2 - y1) * (x - x1):
+            if (y2 - y1) * (x - x2) != (y - y2) * (x2 - x1):
                 return False
         
         return True
-
         
