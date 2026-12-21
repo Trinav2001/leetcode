@@ -6,40 +6,39 @@ class Solution:
         parent = [i for i in range(n)]
 
         def find(x):
-            if x != parent[x]:
-                parent[x] = find(parent[x])
+            while x != parent[x]:
+                x = parent[parent[x]]
+                
             
-            return parent[x]
+            return x
         
         def union(a, b):
-            rootA = find(a)
-            rootB = find(b)
+            p1 = find(a)
+            p2 = find(b)
 
-            if rootA == rootB:
+            if p1 == p2:
                 return
             
-            if rank[rootA] < rank[rootB]:
-                parent[rootA] = rootB
-            
-            elif rank[rootA] > rank[rootB]:
-                parent[rootB] = rootA
+            if rank[p1] < rank[p2]:
+                parent[p1] = p2
+                rank[p2] += rank[p1]
             
             else:
-                parent[rootB] = rootA
-                rank[rootA] += 1
-        
+                parent[p2] = p1
+                rank[p1] += rank[p2]
+
         for a, b in pairs:
             union(a, b)
         
-        group = defaultdict(list)
+        groups = defaultdict(list)
 
         for i in range(n):
             root = find(i)
-            group[root].append(i)
-
+            groups[root].append(i)
+        
         res = list(s)
 
-        for indices in group.values():
+        for indices in groups.values():
             chars = [s[i] for i in indices]
             chars.sort()
 
@@ -47,4 +46,3 @@ class Solution:
                 res[idx] = ch
         
         return ''.join(res)
-    
