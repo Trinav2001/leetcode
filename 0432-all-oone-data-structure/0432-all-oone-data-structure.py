@@ -3,20 +3,19 @@ class Node:
         self.count = count
         self.keys = set()
         self.left = None
-        self.right = None
-        
+        self.right = None 
 
 class AllOne:
 
     def __init__(self):
         self.key_node = {}
-        
+
         self.head = Node(0)
         self.tail = Node(0)
 
         self.head.right = self.tail
         self.tail.left = self.head
-        
+    
     def remove_node(self, node):
         node.left.right = node.right
         node.right.left = node.left
@@ -27,6 +26,7 @@ class AllOne:
 
         node.right.left = new_node
         node.right = new_node
+        
 
     def inc(self, key: str) -> None:
         if key not in self.key_node:
@@ -43,18 +43,18 @@ class AllOne:
         else:
             node = self.key_node[key]
             node.keys.remove(key)
-            
+
             target_count = node.count + 1
 
-            if node.right.count == target_count:
-                target_node = node.right
+            if target_count == node.right.count:
+                new_node = node.right
             
             else:
-                target_node = Node(target_count)
-                self.insert_after(node, target_node)
-                
-            target_node.keys.add(key)
-            self.key_node[key] = target_node
+                new_node = Node(target_count)
+                self.insert_after(node, new_node)
+
+            new_node.keys.add(key)
+            self.key_node[key] = new_node
 
             if len(node.keys) == 0:
                 self.remove_node(node)
@@ -65,32 +65,28 @@ class AllOne:
 
         if node.count == 1:
             del self.key_node[key]
-            
+        
         else:
             target_count = node.count - 1
 
             if node.left.count == target_count:
-                target_node = node.left
+                new_node = node.left
             
             else:
-                target_node = Node(target_count)
-                self.insert_after(node.left, target_node)
+                new_node = Node(target_count)
+                self.insert_after(node.left, new_node)
             
-            target_node.keys.add(key)
-            self.key_node[key] = target_node
-
+            new_node.keys.add(key)
+            self.key_node[key] = new_node
+        
         if len(node.keys) == 0:
             self.remove_node(node)
-
-
-
-
         
 
     def getMaxKey(self) -> str:
         if self.tail.left != self.head:
             return next(iter(self.tail.left.keys))
-
+        
         return ""
 
     def getMinKey(self) -> str:
@@ -98,6 +94,7 @@ class AllOne:
             return next(iter(self.head.right.keys))
         
         return ""
+
         
 
 
