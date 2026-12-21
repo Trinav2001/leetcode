@@ -7,8 +7,8 @@ class Solution:
 
         def find(x):
             while x != parent[x]:
-                x = parent[parent[x]]
-                
+                parent[x] = parent[parent[x]]
+                x = parent[x]
             
             return x
         
