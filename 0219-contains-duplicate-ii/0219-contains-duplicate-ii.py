@@ -1,13 +1,14 @@
 class Solution:
     def containsNearbyDuplicate(self, nums: list[int], k: int) -> bool:
-        mp = {}
+        value_index = defaultdict(int)
 
-        for i in range(len(nums)):
-            if nums[i] in mp:
-                j = mp[nums[i]]
-                if abs(i - j) <= k:
+        for i, num in enumerate(nums):
+            if num in value_index:
+                diff = abs(value_index[num] - i)
+                if diff <= k:
                     return True
             
-            mp[nums[i]] = i
+            value_index[num] = i
         
         return False
+        
