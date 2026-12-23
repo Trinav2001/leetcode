@@ -1,16 +1,17 @@
 class Solution:
     def compress(self, chars: list[str]) -> int:
+        n = len(chars)
+        read = 0
         write = 0
-        i = 0
 
-        while i < len(chars):
-            j = i
-            while j < len(chars) and chars[i] == chars[j]:
-                j += 1
+        while read < n:
+            start = read
+            while read + 1 < n and chars[read] == chars[read + 1]:
+                read += 1
             
-            count = j - i
-            
-            chars[write] = chars[i]
+            count = read - start + 1
+
+            chars[write] = chars[start]
             write += 1
 
             if count > 1:
@@ -18,8 +19,9 @@ class Solution:
                     chars[write] = digit
                     write += 1
             
-            i = j
+            read += 1
         
         return write
 
+        
         
