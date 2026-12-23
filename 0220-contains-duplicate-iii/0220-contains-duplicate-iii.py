@@ -4,28 +4,22 @@ class Solution:
         width = valueDiff + 1
 
         for i, x in enumerate(nums):
+            bucketID = x // width
 
-            bucket_id = x // width
-
-            if bucket_id in bucket:
+            if bucketID in bucket:
                 return True
             
-            if bucket_id - 1 in bucket:
-                if abs(x - bucket[bucket_id - 1]) <= valueDiff:
+            if bucketID - 1 in bucket:
+                if abs(x - bucket[bucketID - 1]) <= valueDiff:
                     return True
-            
-            if bucket_id + 1 in bucket:
-                if abs(x - bucket[bucket_id + 1]) <= valueDiff:
+                
+            if bucketID + 1 in bucket:
+                if abs(x - bucket[bucketID + 1]) <= valueDiff:
                     return True
-            
-            bucket[bucket_id] = x
+
+            bucket[bucketID] = x
 
             if i >= indexDiff:
-                old = nums[i - indexDiff]
-                old_bucket_id = old // width
-                del bucket[old_bucket_id]
-
-        return False
-
-
+                del bucket[nums[i - indexDiff] // width]
         
+        return False
