@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0953-verifying-an-alien-dictionary](https://github.com/Trinav2001/leetcode/tree/master/0953-verifying-an-alien-dictionary) |
 | [0973-k-closest-points-to-origin](https://github.com/Trinav2001/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/Trinav2001/leetcode/tree/master/0994-rotting-oranges) |
+| [0997-find-the-town-judge](https://github.com/Trinav2001/leetcode/tree/master/0997-find-the-town-judge) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Trinav2001/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1014-k-closest-points-to-origin](https://github.com/Trinav2001/leetcode/tree/master/1014-k-closest-points-to-origin) |
 | [1036-rotting-oranges](https://github.com/Trinav2001/leetcode/tree/master/1036-rotting-oranges) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-maximum-frequency-stack](https://github.com/Trinav2001/leetcode/tree/master/0931-maximum-frequency-stack) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Trinav2001/leetcode/tree/master/0953-verifying-an-alien-dictionary) |
 | [0981-time-based-key-value-store](https://github.com/Trinav2001/leetcode/tree/master/0981-time-based-key-value-store) |
+| [0997-find-the-town-judge](https://github.com/Trinav2001/leetcode/tree/master/0997-find-the-town-judge) |
 | [1023-time-based-key-value-store](https://github.com/Trinav2001/leetcode/tree/master/1023-time-based-key-value-store) |
 | [1202-smallest-string-with-swaps](https://github.com/Trinav2001/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Trinav2001/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -1009,6 +1011,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Trinav2001/leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Trinav2001/leetcode/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/Trinav2001/leetcode/tree/master/0684-redundant-connection) |
+| [0997-find-the-town-judge](https://github.com/Trinav2001/leetcode/tree/master/0997-find-the-town-judge) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/Trinav2001/leetcode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Bracket Sequences
 |  |
