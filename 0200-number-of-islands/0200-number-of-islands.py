@@ -5,11 +5,14 @@ class Solution:
 
         def dfs(r, c):
             if r not in range(rows) or c not in range(cols) or grid[r][c] =="0":
-                return 0
+                return
             
             grid[r][c] = "0"
 
-            return dfs(r + 1, c) + dfs(r - 1, c) + dfs(r, c + 1) + dfs(r, c - 1)
+            dfs(r + 1, c) 
+            dfs(r - 1, c) 
+            dfs(r, c + 1) 
+            dfs(r, c - 1)
         
         for i in range(rows):
             for j in range(cols):
