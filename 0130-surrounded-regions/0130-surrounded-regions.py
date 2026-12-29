@@ -3,37 +3,44 @@ class Solution:
         """
         Do not return anything, modify board in-place instead.
         """
-        ROWS = len(board)
-        COLS = len(board[0])
+        rows, cols = len(board), len(board[0])
+        visit = set()
 
-        def dfs(r, c):
-            if r not in range(ROWS) or c not in range(COLS) or board[r][c] != "O":
-                return
+        for i in range(rows):
+            if board[i][0] == "O":
+                board[i][0] = "*"
+                visit.add((i, 0))
             
-            board[r][c] = "*"
-            dfs(r + 1, c)
-            dfs(r - 1, c)
-            dfs(r, c + 1)
-            dfs(r, c - 1)
-                    
-
-        for i in range(ROWS):
-            dfs(i, 0)
-            dfs(i, COLS - 1)
+            if board[i][cols - 1] == "O":
+                board[i][cols - 1] = "*"
+                visit.add((i, cols - 1))
         
-        for j in range(COLS):
-            dfs(0, j)
-            dfs(ROWS - 1, j)
+        for j in range(cols):
+            if board[0][j] == "O":
+                board[0][j] = "*"
+                visit.add((0, j))
+            
+            if board[rows - 1][j] == "O":
+                board[rows - 1][j] = "*"
+                visit.add((rows - 1, j))
+        
+        directions = ((1, 0), (-1, 0), (0, 1), (0, -1))
+        while visit:
+            i, j = visit.pop()
+            
 
-        for i in range(ROWS):
-            for j in range(COLS):
+            for dr, dc in directions:
+                r, c = i + dr, j + dc
+                if r not in range(rows) or c not in range(cols) or board[r][c] != "O":
+                    continue
+                board[r][c] = "*"
+                visit.add((r, c))
+        
+        for i in range(rows):
+            for j in range(cols):
                 if board[i][j] == "*":
                     board[i][j] = "O"
                 
                 elif board[i][j] == "O":
                     board[i][j] = "X"
-        
-        
-    
-        
         
