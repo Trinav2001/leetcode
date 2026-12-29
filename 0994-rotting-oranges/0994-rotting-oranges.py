@@ -1,42 +1,45 @@
 class Solution:
     def orangesRotting(self, grid: list[list[int]]) -> int:
-        ROWS = len(grid)
-        COLS = len(grid[0])
-        fresh = 0
-        time = 0
-
         q = deque()
+        fresh = 0
 
-        for i in range(ROWS):
-            for j in range(COLS):
-                if grid[i][j] == 2:
-                    q.append((i, j))
-                
-                elif grid[i][j] == 1:
+        rows, cols = len(grid), len(grid[0])
+
+        for i in range(rows):
+            for j in range(cols):
+                if grid[i][j] == 1:
                     fresh += 1
+                
+                elif grid[i][j] == 2:
+                    q.append((i, j))
         
-        directions = [(1, 0), (-1, 0), (0, 1), (0, -1)]
+        if fresh == 0:
+            return 0
+        
+        time = -1
+        directions = ((1, 0), (-1, 0), (0, 1), (0, -1))
 
-        while fresh > 0 and q:
-            length = len(q)
+        while q:
+            size = len(q)
 
-            while length:
-                r, c = q.popleft()
+            while size:
+                i, j = q.popleft()
+
                 for dr, dc in directions:
-                    row = r + dr
-                    col = c + dc
+                    r, c = dr + i, dc + j
                     
-                    if row not in range(ROWS) or col not in range(COLS):
+                    if r not in range(rows) or c not in range(cols) or grid[r][c] != 1:
                         continue
 
-                    if grid[row][col] == 1:
-                        fresh -= 1
-                        grid[row][col] = 2
-                        q.append((row, col))
+                    grid[r][c] = 2
+                    fresh -= 1
+                    q.append((r, c))
                 
-                length -= 1
+                size -= 1
             
             time += 1
-
-        return time if fresh == 0 else -1
         
+        return time if fresh == 0 else -1 
+
+
+            
