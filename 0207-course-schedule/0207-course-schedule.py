@@ -1,34 +1,26 @@
 class Solution:
     def canFinish(self, numCourses: int, prerequisites: list[list[int]]) -> bool:
-        preMap = {i:[] for i in range(numCourses)}
+        indegree = [0] * numCourses
+        mp = defaultdict(list)
 
-        for pre, crs in prerequisites:
-            preMap[pre].append(crs)
+        for crs, pre in prerequisites:
+            mp[pre].append(crs)
+            indegree[crs] += 1
         
-        visit = set()
-
-        def dfs(crs):
-            if crs in visit:
-                return False
-
-            if preMap[crs] == []:
-                return True
-
-            visit.add(crs)
-            for nei in preMap[crs]:
-                if not dfs(nei):
-                    return False
-            
-            preMap[crs] = []
-            visit.remove(crs)
-            return True
-                
+        q = deque()
+        for i in range(numCourses):
+            if indegree[i] == 0:
+                q.append(i)
         
-        for crs in range(numCourses):
-            if not dfs(crs):
-                return False
-            
-        return True
+        finish = 0
+        while q:
+            node = q.popleft()
+            finish += 1
 
-
+            for nei in mp[node]:
+                indegree[nei] -= 1
+                if indegree[nei] == 0:
+                    q.append(nei)
+        
+        return finish == numCourses
         
