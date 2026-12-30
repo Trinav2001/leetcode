@@ -9,24 +9,21 @@ class Node:
 from typing import Optional
 class Solution:
     def cloneGraph(self, node: Optional['Node']) -> Optional['Node']:
-        if not node:
-            return None
         oldToNew = {}
-        
-        def DFS(node):
+
+        def dfs(node):
             if node in oldToNew:
                 return oldToNew[node]
             
             copy = Node(node.val)
-            
+
             oldToNew[node] = copy
 
             for nei in node.neighbors:
-                copy.neighbors.append(DFS(nei))
+                copy.neighbors.append(dfs(nei))
             
             return copy
-
-
-        return DFS(node)
+        
+        return dfs(node) if node else None
 
         
