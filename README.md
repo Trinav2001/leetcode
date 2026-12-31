@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/Trinav2001/leetcode/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/Trinav2001/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0747-min-cost-climbing-stairs](https://github.com/Trinav2001/leetcode/tree/master/0747-min-cost-climbing-stairs) |
+| [0752-open-the-lock](https://github.com/Trinav2001/leetcode/tree/master/0752-open-the-lock) |
 | [0772-construct-quad-tree](https://github.com/Trinav2001/leetcode/tree/master/0772-construct-quad-tree) |
 | [0792-binary-search](https://github.com/Trinav2001/leetcode/tree/master/0792-binary-search) |
 | [0816-design-hashset](https://github.com/Trinav2001/leetcode/tree/master/0816-design-hashset) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/Trinav2001/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Trinav2001/leetcode/tree/master/0706-design-hashmap) |
 | [0721-accounts-merge](https://github.com/Trinav2001/leetcode/tree/master/0721-accounts-merge) |
+| [0752-open-the-lock](https://github.com/Trinav2001/leetcode/tree/master/0752-open-the-lock) |
 | [0767-reorganize-string](https://github.com/Trinav2001/leetcode/tree/master/0767-reorganize-string) |
 | [0778-reorganize-string](https://github.com/Trinav2001/leetcode/tree/master/0778-reorganize-string) |
 | [0816-design-hashset](https://github.com/Trinav2001/leetcode/tree/master/0816-design-hashset) |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/Trinav2001/leetcode/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Trinav2001/leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0721-accounts-merge](https://github.com/Trinav2001/leetcode/tree/master/0721-accounts-merge) |
+| [0752-open-the-lock](https://github.com/Trinav2001/leetcode/tree/master/0752-open-the-lock) |
 | [0767-reorganize-string](https://github.com/Trinav2001/leetcode/tree/master/0767-reorganize-string) |
 | [0778-reorganize-string](https://github.com/Trinav2001/leetcode/tree/master/0778-reorganize-string) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Trinav2001/leetcode/tree/master/0953-verifying-an-alien-dictionary) |
@@ -928,6 +931,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/Trinav2001/leetcode/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Trinav2001/leetcode/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/Trinav2001/leetcode/tree/master/0721-accounts-merge) |
+| [0752-open-the-lock](https://github.com/Trinav2001/leetcode/tree/master/0752-open-the-lock) |
 | [0994-rotting-oranges](https://github.com/Trinav2001/leetcode/tree/master/0994-rotting-oranges) |
 | [1036-rotting-oranges](https://github.com/Trinav2001/leetcode/tree/master/1036-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/Trinav2001/leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -1150,4 +1154,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/Trinav2001/leetcode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/Trinav2001/leetcode/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0752-open-the-lock](https://github.com/Trinav2001/leetcode/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
