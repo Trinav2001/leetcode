@@ -878,6 +878,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1325-delete-leaves-with-a-given-value](https://github.com/Trinav2001/leetcode/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Trinav2001/leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1450-delete-leaves-with-a-given-value](https://github.com/Trinav2001/leetcode/tree/master/1450-delete-leaves-with-a-given-value) |
+| [1462-course-schedule-iv](https://github.com/Trinav2001/leetcode/tree/master/1462-course-schedule-iv) |
 | [1544-count-good-nodes-in-binary-tree](https://github.com/Trinav2001/leetcode/tree/master/1544-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
@@ -936,6 +937,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1036-rotting-oranges](https://github.com/Trinav2001/leetcode/tree/master/1036-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/Trinav2001/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Trinav2001/leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1462-course-schedule-iv](https://github.com/Trinav2001/leetcode/tree/master/1462-course-schedule-iv) |
 | [1544-count-good-nodes-in-binary-tree](https://github.com/Trinav2001/leetcode/tree/master/1544-count-good-nodes-in-binary-tree) |
 ## String Matching
 |  |
@@ -998,6 +1000,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Trinav2001/leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Trinav2001/leetcode/tree/master/0210-course-schedule-ii) |
+| [1462-course-schedule-iv](https://github.com/Trinav2001/leetcode/tree/master/1462-course-schedule-iv) |
 ## Union-Find
 |  |
 | ------- |
@@ -1016,6 +1019,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Trinav2001/leetcode/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/Trinav2001/leetcode/tree/master/0684-redundant-connection) |
 | [0997-find-the-town-judge](https://github.com/Trinav2001/leetcode/tree/master/0997-find-the-town-judge) |
+| [1462-course-schedule-iv](https://github.com/Trinav2001/leetcode/tree/master/1462-course-schedule-iv) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/Trinav2001/leetcode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Bracket Sequences
 |  |
