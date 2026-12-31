@@ -1,40 +1,38 @@
+class UnionFind:
+    def __init__(self, n):
+        self.parent = [i for i in range(n + 1)]
+        self.rank = [1] * (n + 1)
+    
+    def find(self, x):
+        while x != self.parent[x]:
+            self.parent[x] = self.parent[self.parent[x]]
+            x = self.parent[x]
+        
+        return x
+    
+    def union(self, x1, x2):
+        p1 = self.find(x1)
+        p2 = self.find(x2)
+
+        if p1 == p2:
+            return False
+        
+        if self.rank[p1] < self.rank[p2]:
+            self.parent[p1] = p2
+            self.rank[p2] += self.rank[p1]
+        
+        else:
+            self.parent[p2] = p1
+            self.rank[p1] += self.rank[p2]
+        
+        return True
+
 class Solution:
     def findRedundantConnection(self, edges: list[list[int]]) -> list[int]:
-        N = len(edges)
-        par = [i for i in range(N + 1)]
-        rank = [1] * (N + 1)
+        n = len(edges)
+        uf = UnionFind(n)
 
-        # find the parent of a node
-        def find(n):
-            if n != par[n]:
-                par[n] = find(par[n])
-            
-            return par[n]
-        
-        # union the nodes
-        def union(n1, n2):
-            p1, p2 = find(n1), find(n2)
-
-            if p1 == p2:
-                return False
-            
-            if rank[p1] < rank[p2]:
-                par[p1] = p2
-                rank[p2] += rank[p1]
-            
-            else:
-                par[p2] = p1
-                rank[p1] += rank[p2]
-            
-            return True
-
-            
         for n1, n2 in edges:
-            if not union(n1, n2):
+            if not uf.union(n1, n2):
                 return [n1, n2]
-        
-        return []
-        
-
-
         
