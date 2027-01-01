@@ -3,18 +3,18 @@ class Solution:
         stack = []
         maxArea = 0
 
-        for index, height in enumerate(heights):
-            start = index
+        for i, height in enumerate(heights):
+            start = i
 
             while stack and stack[-1][1] > height:
-                i, h = stack.pop()
-                maxArea = max(maxArea, h * (index - i))
-                start = i
+                idx, h = stack.pop()
+                maxArea = max(maxArea, h * (i - idx))
+                start = idx
 
             stack.append((start, height))
         
-        for index, height in stack:
-            maxArea = max(maxArea, height * (len(heights) - index))
+        for i, h in stack:
+            maxArea = max(maxArea, h * (len(heights) - i))
         
         return maxArea
         
